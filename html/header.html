@@ -10,15 +10,16 @@
     <header>
         <div class="header-container">
 
-            <h1><a href="index.html">CSTivi</a></h1>
-            <select aria-label="Games" class="games-dropdown" id="games-dropdown">
-                <option value="" disabled selected>Games</option>
-                <option value="case-opening">Case Opening</option>
-                <option value="tiles">Tiles</option>
-            </select>
-
+            <h1 class="brand">
+                <a class="brand-link" href="index.html" aria-label="CSTivi home">
+                    <span class="brand-emblem" aria-hidden="true">C</span>
+                    <span class="brand-wordmark"><span>CS</span>Tivi</span>
+                </a>
+            </h1>
             <button id="inv-button">Inventory</button>
-            <button id="skins-button">Add skins</button>
+            <div class="nav-divider" aria-hidden="true"></div>
+            <button id="case-opening-button">Case Opening</button>
+            <button id="tiles-button">Tiles</button>
             <button id="deposit-button" class="deposit-button">Deposit</button>
             <div id="balance-container">
                 <img src="images/coins2.png" alt="Coins" class="coin-icon"><img>
