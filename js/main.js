@@ -9,7 +9,8 @@ import './inventory.js';
 
 
 
-const gamesDropdown = document.getElementById('games-dropdown');
+const caseOpeningButton = document.getElementById('case-opening-button');
+const tilesButton = document.getElementById('tiles-button');
 const depositButton = document.getElementById('deposit-button');
 const accountButton = document.getElementById('account-button');
 const visaOverlay = document.getElementById('visa-overlay');
@@ -43,20 +44,17 @@ const accountError = document.getElementById('account-error');
 accountError.hidden = true;
 
 
-const skinsButton = document.getElementById('skins-button');
-
 // Event listenerit
 
 
 //------------Pelin valinta-----------------
 
-gamesDropdown.addEventListener('change', (event) => {
-    const selectedGame = event.target.value;
-    if (selectedGame === 'case-opening') {
-        window.location.href = 'case-opening.html';
-    } else if (selectedGame === 'tiles') {
-        window.location.href = 'tiles.html';
-    }
+caseOpeningButton.addEventListener('click', () => {
+    window.location.href = 'case-opening.html';
+});
+
+tilesButton.addEventListener('click', () => {
+    window.location.href = 'tiles.html';
 });
 
 //---------------Overlay event listenerit-----------------
@@ -178,11 +176,6 @@ createAccountButton.addEventListener('click', () => {
 
     updateAccountDisplay(user);
 });
-
-skinsButton.addEventListener('click', () => {
-    location.href = 'skins.html';
-});
-
 
 if (!user && location.hash === '#register') {
     accountOverlay.hidden = false;
