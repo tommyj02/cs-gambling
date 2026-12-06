@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Crate | CSTivi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="overlay-container"></div>
+
+    <div id="header-container"></div>
+
+    <main class="main-content crate-page">
+        <a class="back-to-crates" href="case-opening.html">Back to crates</a>
+        <h1 id="crate-name">Crate</h1>
+        <p id="crate-price" class="crate-price"></p>
+        <div class="crate-display">
+            <img id="crate-image" class="crate-preview-image" alt="">
+            <section id="crate-roll" class="crate-roll" hidden aria-label="Crate roll">
+                <div class="crate-roll-window" id="crate-roll-window">
+                    <div class="crate-roll-track" id="crate-roll-track"></div>
+                    <div class="crate-roll-marker" aria-hidden="true"></div>
+                </div>
+                <p id="crate-roll-result" class="crate-roll-result" role="status" aria-live="polite"></p>
+            </section>
+        </div>
+        <button id="open-crate-button" type="button" disabled>Open crate</button>
+        <div class="crate-showcase" id="crate-showcase" aria-label="Crate items"></div>
+    </main>
+
+    <script src="js/shared-elements.js"></script>
+    <script type="module" src="js/crate-opening.js"></script>
+</body>
+</html>
