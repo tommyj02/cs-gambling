@@ -16,6 +16,8 @@ const crates = {
     legendary: { name: 'Legendary', price: 50, range: [20, 26], image: 'images/legendary.png' }
 };
 
+const rollAudio = new Audio('./audio/casespin.mp3');
+
 const crateName = document.getElementById('crate-name');
 const selectedCrate = new URLSearchParams(window.location.search).get('crate');
 const openCrateButton = document.getElementById('open-crate-button');
@@ -109,6 +111,7 @@ async function populateCrateShowcase(crateId) {
             user.deduct(crate.price);
             updateBalanceDisplay(user);
             rollCrate(crateItems, winner);
+            playSound(rollAudio);
         });
         openCrateButton.disabled = false;
     } catch (error) {
@@ -210,4 +213,9 @@ function rollCrate(items, winner) {
         openCrateButton.textContent = 'Open crate';
         openCrateButton.disabled = false;
     };
+}
+
+function playSound(sound) {
+    const copy = sound.cloneNode();
+    copy.play();
 }

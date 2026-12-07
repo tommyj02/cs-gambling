@@ -383,8 +383,9 @@ button[aria-pressed="true"] {
     display: flex;
     flex-direction: column;
     overflow-y: auto;
-    height: 55%;
-    width: 55%;
+    height: auto;
+    max-height: 90vh;
+    width: min(900px, 95vw);
 }
 
 .inv-overlay[hidden] {
@@ -485,8 +486,9 @@ button[aria-pressed="true"] {
     gap: 20px;
     display: flex;
     flex-direction: column;
-    width: 25%;
-    height: 30%;
+    height: auto;
+    max-height: 90vh;
+    width: min(900px, 95vw);
 }
 
 .visa:hover {
