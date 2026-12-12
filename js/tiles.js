@@ -479,7 +479,7 @@ let closeActiveWinOverlay = null;
 function showWinOverlay(payout, duration) {
     const winOverlay = document.getElementById('tiles-win-overlay');
     const winDiv = document.getElementById('tiles-win-overlay-content');
-    const winCloseButton = document.getElementById('close-win-overlay');
+    const winCloseButton = document.getElementById('close-tiles-win-overlay');
     const winMessage = document.getElementById('tiles-win-message');
     winMessage.textContent = `You have won ${payout.toFixed(2)} coins!`;
     const winImage = document.getElementById('tiles-win-image');
